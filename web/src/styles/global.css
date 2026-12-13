@@ -1,6 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 16px;
   color: #18243a;
   background: #f7f9fc;
   font-synthesis: none;
@@ -10,6 +10,7 @@
 }
 body {
   margin: 0;
+  line-height: 1.5;
 }
 button,
 input,
@@ -30,12 +31,12 @@ button:disabled {
 .sidebar {
   background: #fff;
   border-right: 1px solid #e9edf4;
-  width: 246px;
-  min-width: 246px;
-  padding: 32px 17px;
+  width: 256px;
+  min-width: 256px;
+  padding: 32px 18px;
   display: flex;
   flex-direction: column;
-  gap: 34px;
+  gap: 32px;
 }
 .brand {
   display: flex;
@@ -43,19 +44,21 @@ button:disabled {
   gap: 11px;
   padding: 0 13px;
   font:
-    800 22px "Manrope",
-    sans-serif;
-  letter-spacing: -1.3px;
+    700 24px "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  letter-spacing: -0.2px;
 }
 .brand-icon {
   display: grid;
   place-items: center;
-  width: 39px;
-  height: 39px;
-  border-radius: 13px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
   background: #435be9;
   color: #fff;
-  font-size: 28px;
+  font-size: 26px;
 }
 .brand-dot {
   color: #435be9;
@@ -63,22 +66,24 @@ button:disabled {
 .brand small {
   display: block;
   font:
-    700 8px "DM Sans",
-    sans-serif;
-  letter-spacing: 2.3px;
+    700 10px "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  letter-spacing: 1.6px;
   color: #98a2b5;
-  margin-top: -3px;
+  margin-top: -1px;
 }
 .nav-label,
 .eyebrow {
-  font-size: 10px;
-  letter-spacing: 1.7px;
-  font-weight: 800;
-  color: #909cb2;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  font-weight: 700;
+  color: #7d8aa2;
 }
 .nav-label {
   padding: 0 13px;
-  margin-bottom: -21px;
+  margin-bottom: -18px;
 }
 .sidebar nav {
   display: grid;
@@ -86,14 +91,14 @@ button:disabled {
 }
 .nav {
   display: flex;
-  gap: 14px;
+  gap: 12px;
   align-items: center;
-  padding: 14px;
+  padding: 12px 14px;
   border: 0;
   background: none;
   border-radius: 9px;
-  color: #68758a;
-  font-size: 13px;
+  color: #5b687d;
+  font-size: 15px;
   font-weight: 700;
   text-align: left;
 }
@@ -110,54 +115,57 @@ button:disabled {
 .sidebar-bottom {
   margin-top: auto;
   border-top: 1px solid #eef0f6;
-  padding: 24px 9px 0;
+  padding: 22px 9px 0;
   display: flex;
   align-items: center;
   gap: 10px;
   font-weight: 700;
-  font-size: 12px;
+  font-size: 14px;
 }
 .sidebar-bottom small {
-  color: #a0a9b9;
-  font-weight: 500;
+  color: #8f99aa;
+  font-weight: 400;
+  font-size: 13px;
 }
 .avatar {
   background: #e8eaff;
   color: #4d61e7;
   border-radius: 50%;
-  width: 35px;
-  height: 35px;
+  width: 38px;
+  height: 38px;
   display: grid;
   place-items: center;
+  font-size: 16px;
 }
 .main-shell {
   flex: 1;
   min-width: 0;
 }
 .topbar {
-  height: 79px;
+  height: 78px;
   background: #fff;
   border-bottom: 1px solid #edf0f5;
   padding: 0 5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
 }
 .breadcrumb {
   color: #53617a;
-  font-size: 13px;
-  font-weight: 650;
+  font-size: 15px;
+  font-weight: 700;
 }
 .breadcrumb span {
-  padding: 0 12px;
+  padding: 0 10px;
   color: #b4bfd1;
 }
 .btn {
   border: 0;
   border-radius: 9px;
-  padding: 12px 17px;
-  font-size: 12px;
-  font-weight: 800;
+  padding: 11px 17px;
+  font-size: 14px;
+  font-weight: 700;
   transition: 0.15s;
 }
 .btn-light {
@@ -176,46 +184,48 @@ button:disabled {
 .content {
   max-width: 1460px;
   margin: auto;
-  padding: 43px 5% 20px;
+  padding: 40px 5% 24px;
 }
 .intro {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 32px;
+  margin-bottom: 30px;
 }
 .intro h1 {
   font:
-    800 clamp(25px, 3vw, 35px) "Manrope",
-    sans-serif;
-  letter-spacing: -1.5px;
+    700 clamp(28px, 3vw, 38px) "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  letter-spacing: -0.3px;
   margin: 8px 0;
 }
 .intro p,
 .hint {
-  color: #8995a7;
-  font-size: 13px;
+  color: #6f7c91;
+  font-size: 15px;
   margin: 0;
 }
 .wave {
   color: #e3ad56;
-  font-size: 24px;
+  font-size: 26px;
 }
 .status {
   background: #f0f9f4;
   color: #3a9164;
   border: 1px solid #dbf1e5;
-  padding: 9px 14px;
+  padding: 9px 15px;
   border-radius: 25px;
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 700;
   white-space: nowrap;
 }
 .status-dot {
   display: inline-block;
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: #36b777;
   margin-right: 6px;
@@ -224,7 +234,7 @@ button:disabled {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 23px;
+  margin-bottom: 24px;
 }
 .stat-card,
 .card {
@@ -234,40 +244,42 @@ button:disabled {
   box-shadow: 0 6px 18px #23375e05;
 }
 .stat-card {
-  min-height: 156px;
+  min-height: 158px;
   padding: 23px;
   position: relative;
   overflow: hidden;
 }
 .stat-label {
-  font-size: 10px;
-  letter-spacing: 1.1px;
-  color: #8d9aaf;
-  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.9px;
+  color: #7c899f;
+  font-weight: 700;
   display: flex;
   justify-content: space-between;
 }
 .stat-label span {
-  font-size: 17px;
+  font-size: 18px;
   color: #b8c4d5;
 }
 .stat-number {
   font:
-    800 32px "Manrope",
-    sans-serif;
-  letter-spacing: -1.4px;
-  margin-top: 16px;
+    700 34px "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  letter-spacing: -0.3px;
+  margin-top: 14px;
   color: #263248;
 }
 .stat-number small {
-  font-size: 18px;
+  font-size: 20px;
 }
 .stat-card:first-child .stat-number {
   color: #435be9;
 }
 .stat-card p {
-  color: #9fa9b7;
-  font-size: 11px;
+  color: #8490a3;
+  font-size: 14px;
   margin: 6px 0 0;
 }
 .stat-decoration {
@@ -281,7 +293,7 @@ button:disabled {
 }
 .columns {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 1fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
   gap: 22px;
 }
 .primary-column,
@@ -297,28 +309,30 @@ button:disabled {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 23px;
+  margin-bottom: 22px;
 }
 .panel-heading h2 {
   font:
-    800 18px "Manrope",
-    sans-serif;
-  letter-spacing: -0.5px;
-  margin: 7px 0 0;
+    700 22px "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  letter-spacing: -0.2px;
+  margin: 6px 0 0;
 }
 .pill {
   background: #f2f4f9;
-  color: #8190a7;
+  color: #6b7b94;
   border-radius: 30px;
-  padding: 8px 11px;
-  font-size: 10px;
-  font-weight: 800;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 700;
 }
 .empty {
   text-align: center;
   padding: 38px 10px 44px;
-  color: #8a96aa;
-  font-size: 12px;
+  color: #77849a;
+  font-size: 15px;
 }
 .empty-icon {
   display: grid;
@@ -333,7 +347,8 @@ button:disabled {
 }
 .empty h3 {
   color: #2f3b50;
-  font-size: 15px;
+  font-size: 18px;
+  margin: 0 0 8px;
 }
 .empty.compact {
   padding: 25px;
@@ -353,34 +368,34 @@ button:disabled {
   gap: 12px;
 }
 .bill-symbol {
-  height: 41px;
-  width: 41px;
+  height: 42px;
+  width: 42px;
   border-radius: 12px;
   background: #eef1ff;
   color: #4960e9;
   display: grid;
   place-items: center;
-  font-size: 19px;
+  font-size: 20px;
 }
 .bill-title {
   flex: 1;
 }
 .bill-title h3 {
-  font-size: 13px;
-  margin: 0 0 5px;
+  font-size: 17px;
+  margin: 0 0 4px;
 }
 .bill-title span {
-  font-size: 11px;
-  color: #9ca6b6;
+  font-size: 14px;
+  color: #828ea1;
 }
 .bill-top strong {
-  font-size: 15px;
+  font-size: 18px;
 }
 .shares {
-  padding: 8px 0 0 53px;
+  padding: 8px 0 0 54px;
 }
 .share {
-  gap: 8px;
+  gap: 10px;
   padding: 11px 0;
   border-bottom: 1px solid #f1f3f7;
 }
@@ -388,47 +403,47 @@ button:disabled {
   border: 0;
 }
 .person {
-  gap: 8px;
+  gap: 10px;
   flex: 1;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
 }
 .person-avatar {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   background: #e9edf9;
   color: #6477b0;
   display: grid;
   place-items: center;
   border-radius: 50%;
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 700;
 }
 .person-avatar.big {
-  width: 39px;
-  height: 39px;
-  font-size: 14px;
+  width: 42px;
+  height: 42px;
+  font-size: 16px;
 }
 .share-amount {
-  font-size: 12px;
-  font-weight: 800;
+  font-size: 15px;
+  font-weight: 700;
 }
 .paid-tag {
-  font-size: 10px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 700;
   color: #24966a;
   background: #eaf8f1;
-  padding: 7px 9px;
+  padding: 6px 10px;
   border-radius: 6px;
 }
 .pay-btn {
-  font-size: 10px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 700;
   color: #445be6;
   background: #edf0ff;
   border: 0;
   border-radius: 6px;
-  padding: 8px;
+  padding: 7px 12px;
 }
 .balance {
   border-top: 1px solid #f1f3f8;
@@ -439,24 +454,24 @@ button:disabled {
   flex: 1;
 }
 .balance-person strong {
-  font-size: 12px;
+  font-size: 15px;
   display: block;
 }
 .balance-person small {
-  color: #9ca7b7;
-  font-size: 10px;
+  color: #8490a3;
+  font-size: 13px;
   display: block;
-  margin-top: 5px;
+  margin-top: 4px;
 }
 .balance-value {
-  font-size: 13px;
+  font-size: 16px;
 }
 .zero {
-  font-size: 13px;
+  font-size: 16px;
   color: #39aa7e;
 }
 .action-panel .hint {
-  margin: -10px 0 22px;
+  margin: -10px 0 20px;
   line-height: 1.6;
 }
 .action-panel form {
@@ -464,8 +479,8 @@ button:disabled {
   gap: 9px;
 }
 label {
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 14px;
+  font-weight: 700;
   color: #48566d;
 }
 input {
@@ -473,17 +488,17 @@ input {
   background: #fff;
   border: 1px solid #e4e9f2;
   border-radius: 8px;
-  padding: 13px;
+  padding: 12px 13px;
   color: #29364b;
   outline: none;
-  font-size: 12px;
+  font-size: 15px;
 }
 input:focus {
   border-color: #6579e8;
   box-shadow: 0 0 0 3px #6579e81a;
 }
 input::placeholder {
-  color: #b1bdcc;
+  color: #a6b2c2;
 }
 .action-panel form label:not(:first-child) {
   margin-top: 9px;
@@ -501,6 +516,7 @@ input::placeholder {
 .input-money span {
   padding-left: 13px;
   color: #7c8ba4;
+  font-size: 15px;
 }
 .input-money input {
   border: 0;
@@ -510,9 +526,9 @@ input::placeholder {
   border: 1px solid #edf0fb;
   border-radius: 8px;
   padding: 13px;
-  color: #7e8ea9;
-  font-size: 11px;
-  line-height: 1.6;
+  color: #667794;
+  font-size: 14px;
+  line-height: 1.55;
   margin-top: 7px;
 }
 .tip {
@@ -528,13 +544,13 @@ input::placeholder {
   font-size: 22px;
 }
 .tip strong {
-  font-size: 12px;
+  font-size: 15px;
 }
 .tip p {
-  color: #8090b0;
-  font-size: 11px;
-  line-height: 1.7;
-  margin: 7px 0 0;
+  color: #6b7b9a;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 6px 0 0;
 }
 .alert {
   display: flex;
@@ -542,14 +558,14 @@ input::placeholder {
   gap: 12px;
   border-radius: 9px;
   margin-bottom: 20px;
-  padding: 14px;
-  font-size: 12px;
+  padding: 14px 16px;
+  font-size: 15px;
 }
 .alert button {
   margin-left: auto;
   border: 0;
   background: none;
-  font-size: 20px;
+  font-size: 22px;
   color: inherit;
 }
 .alert.error {
@@ -561,28 +577,31 @@ input::placeholder {
   color: #287c53;
 }
 .welcome {
-  max-width: 560px;
-  padding: 50px;
+  max-width: 580px;
+  padding: 46px;
   margin: auto;
   text-align: center;
 }
 .welcome-graphic {
-  font-size: 58px;
+  font-size: 56px;
   color: #5869e9;
 }
 .welcome h2 {
   font:
-    800 24px "Manrope",
-    sans-serif;
+    700 26px "Times New Roman",
+    Times,
+    Georgia,
+    serif;
+  margin: 12px 0;
 }
 .welcome p {
-  font-size: 13px;
-  color: #8491a6;
-  line-height: 1.8;
+  font-size: 15px;
+  color: #6e7b91;
+  line-height: 1.7;
 }
 .inline-form {
   text-align: left;
-  margin-top: 30px;
+  margin-top: 28px;
 }
 .inline-form label {
   display: block;
@@ -598,11 +617,12 @@ input::placeholder {
 .center {
   text-align: center;
   padding: 60px;
+  font-size: 16px;
 }
 footer {
   text-align: center;
-  color: #b0b9c8;
-  font-size: 10px;
+  color: #8b96a8;
+  font-size: 13px;
   padding: 38px 0 15px;
 }
 .footer-sep {
@@ -619,9 +639,9 @@ footer {
   padding: 10px 12px;
   background: #fff;
   color: #475570;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
-  max-width: 180px;
+  max-width: 190px;
 }
 .recent-homes {
   margin-top: 26px;
@@ -664,48 +684,51 @@ footer {
     justify-content: space-between;
   }
   .nav {
-    padding: 10px 7px;
-    font-size: 11px;
-    gap: 5px;
+    padding: 10px 8px;
+    font-size: 14px;
+    gap: 6px;
   }
   .nav-label,
   .sidebar-bottom {
     display: none;
   }
   .brand {
-    font-size: 18px;
+    font-size: 20px;
   }
   .brand small {
-    font-size: 7px;
+    font-size: 9px;
   }
   .topbar {
-    height: 58px;
+    height: auto;
+    min-height: 58px;
+    padding: 10px 16px;
+    flex-wrap: wrap;
   }
   .content {
-    padding: 25px 16px;
+    padding: 24px 16px;
   }
   .intro {
     align-items: flex-start;
   }
   .intro h1 {
-    font-size: 25px;
+    font-size: 26px;
   }
   .status {
-    font-size: 9px;
-    padding: 6px;
+    font-size: 12px;
+    padding: 6px 10px;
   }
   .stats {
-    gap: 9px;
+    gap: 10px;
   }
   .stat-card {
-    min-height: 136px;
+    min-height: 142px;
     padding: 16px;
   }
   .stat-label {
-    font-size: 8px;
+    font-size: 11px;
   }
   .stat-number {
-    font-size: 25px;
+    font-size: 26px;
   }
   .panel {
     padding: 18px;
