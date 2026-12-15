@@ -238,7 +238,9 @@ function Dashboard() {
   }
 
   const total = balances.reduce((n, b) => n + b.outstandingCents, 0)
-  const paidShares = bills.flatMap((b) => b.shares).filter((s) => s.paidAt).length
+  const paidShares = bills
+    .flatMap((b) => b.shares)
+    .filter((share) => share.amountCents === 0 || share.paidAt).length
   const allShares = bills.reduce((n, b) => n + b.shares.length, 0)
   const memberNameById = (id: string) => home?.members.find((m) => m.id === id)?.name ?? 'Member'
 
@@ -357,7 +359,7 @@ function Dashboard() {
               <div className="welcome-graphic">⌂</div>
               <h2>Create your first home</h2>
               <p>
-                Start by naming your shared space. Then invite members and split your first bill.
+                Start by naming your shared space. Then add members and split your first bill.
               </p>
               <form onSubmit={createHome} className="inline-form">
                 <label htmlFor="home-name">Home name</label>
@@ -436,7 +438,7 @@ function Dashboard() {
                   </div>
                   <div className="stat-card">
                     <div className="stat-label">
-                      ACTIVE MEMBERS <span>♙</span>
+                      MEMBERS <span>♙</span>
                     </div>
                     <div className="stat-number">
                       {(home?.members.length ?? 0).toString().padStart(2, '0')}
@@ -445,7 +447,7 @@ function Dashboard() {
                   </div>
                   <div className="stat-card">
                     <div className="stat-label">
-                      SHARES PAID <span>✓</span>
+                      SHARES SETTLED <span>✓</span>
                     </div>
                     <div className="stat-number">
                       {allShares ? Math.round((paidShares / allShares) * 100) : 0}
@@ -464,7 +466,7 @@ function Dashboard() {
                       <div className="panel-heading">
                         <div>
                           <span className="eyebrow">EXPENSE TRACKER</span>
-                          <h2>Recent bills</h2>
+                          <h2>Bills</h2>
                         </div>
                         <span className="pill">{bills.length} bills</span>
                       </div>
@@ -496,7 +498,9 @@ function Dashboard() {
                                       <span>{memberNameById(share.memberId)}</span>
                                     </div>
                                     <span className="share-amount">{money(share.amountCents)}</span>
-                                    {share.paidAt ? (
+                                    {share.amountCents === 0 ? (
+                                      <span className="paid-tag">No amount due</span>
+                                    ) : share.paidAt ? (
                                       <span className="paid-tag">✓ Paid</span>
                                     ) : (
                                       <button
@@ -562,7 +566,7 @@ function Dashboard() {
                           <h2>Add a member</h2>
                         </div>
                       </div>
-                      <p className="hint">Invite another person to share expenses.</p>
+                      <p className="hint">Add a person to this home's member list.</p>
                       <form onSubmit={addMember}>
                         <label htmlFor="member-name">Member name</label>
                         <input
@@ -636,8 +640,8 @@ function Dashboard() {
                     <div>
                       <strong>Keep everything in sync</strong>
                       <p>
-                        All shares are saved securely, with duplicate payments protected at the
-                        database level.
+                        Shares are saved to the database. Payment updates can be retried safely if
+                        a request is interrupted.
                       </p>
                     </div>
                   </div>
