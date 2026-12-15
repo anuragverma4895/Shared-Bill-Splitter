@@ -141,7 +141,3 @@ Use the database ID returned by the first command in `api/wrangler.jsonc` before
 - Bills and members cannot currently be edited or deleted through the interface or API.
 - The interface currently formats amounts as USD; there is no currency selection or conversion.
 - The Wrangler config needs a real D1 database ID before Cloudflare deployment. The repository does not include production hosting or domain configuration.
-
-## License
-
-No license file is currently included. Unless the repository owner adds one, normal copyright restrictions apply.
