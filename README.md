@@ -132,12 +132,3 @@ pnpm --filter bill-splitter-api deploy
 ```
 
 Use the database ID returned by the first command in `api/wrangler.jsonc` before running the migration and deploy commands. The web Vite proxy is for local development only. A production web host must route `/api` to the Worker on the same origin, or the app/API need additional production API URL and CORS configuration. No production frontend hosting configuration is included.
-
-## Current scope and security
-
-- There are no user accounts, authentication, roles, or per-member access controls. Anyone who knows a home ID can read and change that home through the API. Treat the ID as sensitive and do not use this version for confidential financial or personal data.
-- The app has no invitation or notification system. To open a home in another browser, the home ID would need to be shared manually; recent-home lists are not synced.
-- Payments are marked manually and are not processed or verified by a financial provider.
-- Bills and members cannot currently be edited or deleted through the interface or API.
-- The interface currently formats amounts as USD; there is no currency selection or conversion.
-- The Wrangler config needs a real D1 database ID before Cloudflare deployment. The repository does not include production hosting or domain configuration.
